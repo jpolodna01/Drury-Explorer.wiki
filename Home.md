@@ -14,3 +14,15 @@ Cost Analysis:
 Tech Plan:
 
 Deployment Diagram:
+
+## Sprint 1 - Inception Phase
+
+Use Case:
+
+Risk Analysis:
+
+Cost Analysis:
+
+Tech Plan:
+
+Deployment Diagram:
