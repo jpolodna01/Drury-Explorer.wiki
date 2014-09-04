@@ -21,7 +21,7 @@ Use Case:
 Risk Analysis:
 
 Cost Analysis:
-![Cost Estimate Sprint 1](CostEstimateSprint1)
+![Cost Estimate Sprint 1](E:\Docs\pers\Computer Science\R&D1\DruryExplorerWikiRepo\CostEstimateSprint1)
 
 Tech Plan:
 
