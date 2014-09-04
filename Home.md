@@ -4,8 +4,7 @@
 Drury Explorer is a mobile app to be used on Android devices which provides a tour of the Drury Campus. 
 ## High Level Inception
 Initial Use Case Model:
-![The use case](C:\Users\Gift Malitong\Pictures\Josef Stuff\HliUseCase.jpg "HLI Use Case")
-![Hello...I am working](C:\Users\Gift Malitong\Pictures\Josef Stuff\HliUseCase.jpg)
+
 Risk Analysis:
 
 Cost Analysis:
