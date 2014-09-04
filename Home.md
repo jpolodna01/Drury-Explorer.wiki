@@ -21,6 +21,7 @@ Use Case:
 Risk Analysis:
 
 Cost Analysis:
+![Cost Estimate Sprint 1](CostEstimateSprint1)
 
 Tech Plan:
 
