@@ -48,18 +48,27 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 ## Sprint 1 - Inception Phase
 
-Use Case:
+### Use Case:
 
 ![Use Case-Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint%201.jpg)
 
-Risk Analysis:
+### Risk Analysis:
 
-Cost Analysis:
+* Android Studio is in Beta and may be buggy or lack features we need.
+* Google does not have many tutorials for android studio, most tutorials are for Eclipse.
+* We need to learn Android architecture.
+* Map plugins may or may not be what we need.
+* We are students and each of us work a lot.
 
-![Cost Estimate Sprint 1](CostEstimateSprint1.png)
+### Cost Analysis:
 
-Tech Plan: Hello 
+![Cost Estimate Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint%201%20Inception%20-%20Cost%20Analysis.jpg)
 
-![Tech Plan for sprint 1 inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/HLC-TechPlan.PNG)
+### Tech Plan:
 
-Deployment Diagram:
+* Daiv: Google Maps Expert
+* Daniel: MySQL, PHP
+* Josef: Android Studio, SQLite, PHP
+
+
+### Deployment Diagram:
