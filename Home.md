@@ -15,10 +15,11 @@ Tech Plan:
 
 Deployment Diagram:
 ![Deployment Diagram: High level Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/DeploymentDiagram1.jpg)
+
 ## Sprint 1 - Inception Phase
 
 Use Case:
-
+![Use Case-Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint%201.jpg)
 Risk Analysis:
 
 Cost Analysis:
