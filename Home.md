@@ -25,7 +25,7 @@ Initial estimate (based in math void of some important variables): 5 person mont
 
 The **Primary Technologies** are those which we felt certain it would be possible to exclude from our work given they are essential to the app and few alternatives existed.
 
-**Primary Technologies**
+**Primary Technologies** <br/>
 1. Google Maps <br />
 2. MySQL <br />
 3. SQLite <br />
@@ -33,13 +33,13 @@ The **Primary Technologies** are those which we felt certain it would be possibl
 
 The **Secondary and Undecided Technologies** were technologies that we were deciding between and/or not sure if they were essential. All of the technologies are not essential with the exception of the final two, Android Studios and Eclipse, as it is necessary to use one or the other for development.
 
-**Secondary and Undecided Technologies**
-1. Appery.io
-2. PhoneGap
-3. Appmakr
-4. App inventor for android
-5. Appcelerator and titanium
-6. Android Studios
+**Secondary and Undecided Technologies** <br/>
+1. Appery.io <br/>
+2. PhoneGap <br/>
+3. Appmakr <br/>
+4. App inventor for android <br/>
+5. Appcelerator and titanium <br/>
+6. Android Studios <br/>
 7. Eclipse
 
 ### Deployment Diagram:
