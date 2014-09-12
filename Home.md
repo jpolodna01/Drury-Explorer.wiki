@@ -5,7 +5,7 @@ Drury Explorer is a mobile app to be used on Android devices which provides a to
 ## High Level Inception
 Initial Use Case Model:
 
-![High Level Inception Use Case](UseCaseDiagramSprint1Inception.png)
+![High Level Inception Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/UseCaseDiagram1.jpg)
 
 Risk Analysis:
 
