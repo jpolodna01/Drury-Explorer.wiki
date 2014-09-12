@@ -7,13 +7,43 @@ Initial Use Case Model:
 
 ![High Level Inception Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/UseCaseDiagram1.jpg)
 
-Risk Analysis:
+### Risk Analysis:
 
-Cost Analysis:
+* Where do we keep the database after deployment?
+* Who will maintain the app (keep info up to date, add/remove buildings)?
+* Learning the Android architecture
+* How to keep records of student appointments?
+* WHat is the possibility/difficulty of porting from Android to Apple?
+* Apple style apps are "fresh" but how will it hold up on Android?
+* Accuracy of phone GPS (REALLY BAD at pinpointing exact location)
 
-Tech Plan:
+### Cost Analysis:
 
-Deployment Diagram:
+Initial estimate (based in math void of some important variables): 5 person months for our group
+
+### Tech Plan:
+
+The **Primary Technologies** are those which we felt certain it would be possible to exclude from our work given they are essential to the app and few alternatives existed.
+
+**Primary Technologies**
+1. Google Maps <br />
+2. MySQL <br />
+3. SQLite <br />
+4. Android SDK <br />
+
+The **Secondary and Undecided Technologies** were technologies that we were deciding between and/or not sure if they were essential. All of the technologies are not essential with the exception of the final two, Android Studios and Eclipse, as it is necessary to use one or the other for development.
+
+**Secondary and Undecided Technologies**
+1. Appery.io
+2. PhoneGap
+3. Appmakr
+4. App inventor for android
+5. Appcelerator and titanium
+6. Android Studios
+7. Eclipse
+
+### Deployment Diagram:
+
 ![Deployment Diagram: High level Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/DeploymentDiagram1.jpg)
 
 ## Sprint 1 - Inception Phase
