@@ -19,12 +19,17 @@ Deployment Diagram:
 ## Sprint 1 - Inception Phase
 
 Use Case:
+
 ![Use Case-Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint%201.jpg)
+
 Risk Analysis:
 
 Cost Analysis:
+
 ![Cost Estimate Sprint 1](CostEstimateSprint1.png)
 
-Tech Plan:
+Tech Plan: Hello 
+
+![Tech Plan for sprint 1 inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/HLC-TechPlan.PNG)
 
 Deployment Diagram:
