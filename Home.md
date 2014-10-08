@@ -156,4 +156,52 @@ Josef: Tech Plan, Deployment Diagram, and Risk Analysis
 
 ## Sprint 1 Transition Phase
 
+###  Use Case
+![Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/UseCase.png)
 
+###  Class Diagram
+![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/ClassDiagram.jpg)
+
+###  Risk Analysis
+
+* Android Studio being in beta did not prove to be an issue
+* Despite the lack of Android Studio specific tutorials, Eclipse tutorials have been sufficient
+* Android Architecture is not too difficult
+* Do not require plugins for the map, only Google maps API
+* Regardless of being students, we were capable of completing everything we needed to.
+* SQLite is a tentative risk given Sprint 1
+* Google maps might not provide every desired function
+
+### Tech Plan
+
+* Android Studio
+* Google Maps
+* SQLite
+
+Both Android Studio and Google maps were sufficient in establishing a skeletal framework for the remainder of the project and filled our needs in every manner for the first sprint. SQLite was not implemented in Sprint 1 despite our efforts to do so, but with the useful functionality it provides with on-board database management, we might very well implement it in the future.
+
+### Component Diagram
+
+![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Component.png)
+
+### Deployment Diagram
+![Deployment Model](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/DeploymentModel.jpg)
+
+### Sequence Diagram
+**Hall Sequence**
+![Hall Sequence Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/SequenceHall.png)
+
+**Department Sequence **
+![Department Sequence](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/SequenceBoundary.png)
+
+**Map Sequence**
+![Map Sequence](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/SequenceMap.png)
+
+
+### Acceptance Test Report
+
+The DU Explorer App is now capable of everything we established we were desired in it being capable of doing in our acceptance report drafted previously: pulling up pages, switching tabs, and seeing the correct titles.
+
+### Client Meeting
+
+Our meeting with the client was a great success as we demoed to her our app at its current stated and explained the future direction for development. Everything was received with approval and no alterations were required to our development path.
