@@ -81,18 +81,25 @@ Our goal with this phase was to take everything established in inception and dev
 
 ### Use Case
 
+![Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/UseCase.jpg)
 
 ### Class Diagram
 
+![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/ClassDiagram.jpg)
 
 ### Sequence Diagrams
 
+![Sequence Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/Sequence1.png)
+
+This sequence diagram is one of three that displays how the system operates through a single request being processed. The process for doing so is identical across the other two for map and halls.
 
 ### Component Diagram
 
+![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/Component.jpg)
 
 ### Deployment Model
 
+![Deployment Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/DeploymentModel.jpg)
 
 ### Acceptance Plan
 
