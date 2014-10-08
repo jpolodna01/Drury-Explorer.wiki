@@ -114,6 +114,9 @@ Josef: Deployment Model and ERD
 
 ## Sprint 1 Construction Phase
 
+### Use Case
+![Use Case ](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/UseCase.png)
+
 ## Sprint 1 Transition Phase
 
 
