@@ -120,7 +120,39 @@ Josef: Deployment Model and ERD
 ### Class Diagram
 ![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/ClassDiagram.jpg)
 
+### Component Diagram
+![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Component.png)
 
+### Deployment Model
+![Deployment Model](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/DeploymentModel.jpg)
+
+### ERD
+![ERD](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/ERD.jpg)
+
+### Screen Template
+![Screen Template Mock](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Mock.png)
+
+### Acceptance Procedures
+
+For acceptance we were primarily interested in the app being capable of pulling up the pages, switching the tabs, and observing the correct titles on the tabs. 
+
+### Unit and Integration Testing
+
+**Unit testing**
+![Testing 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Test1.png)
+
+**Integration Testing**
+![Testing 2](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Test2.png)
+
+### Current Issues
+
+Action bar tabs implemented were not linked to the tabs but rather buttons, and the pages were not destroyed upon visiting a new activity page. The latter of the problems could lead to a nasty accumulation of pages that could hinder the performance of the app by consuming excessive resources.
+
+### Transition Plan
+
+Daiv: Use Case and Class Diagram 
+Daniel: Component and Sequence Diagrams, and Risk Analysis
+Josef: Tech Plan, Deployment Diagram, and Risk Analysis
 
 ## Sprint 1 Transition Phase
 
