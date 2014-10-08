@@ -73,6 +73,7 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 ### Deployment Diagram:
 
+![Deployment Diagram Sprint 1 Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1InceptionDeployment.jpg)
 
 ## Sprint 1 Elaboration Phase
 
@@ -104,6 +105,8 @@ Daiv: Use Case and Class Diagrams
 Daniel: Sequence Diagram, Component Model, ERD, and finished design template
 Josef: Deployment Model and ERD
 
+## Sprint 1 Construction Phase
 
+## Sprint 1 Transition Phase
 
 
