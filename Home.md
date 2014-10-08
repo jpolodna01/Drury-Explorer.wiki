@@ -72,3 +72,38 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 
 ### Deployment Diagram:
+
+
+## Sprint 1 Elaboration Phase
+
+Our goal with this phase was to take everything established in inception and develop it into an architecture for the construction phase of development.
+
+### Use Case
+
+
+### Class Diagram
+
+
+### Sequence Diagrams
+
+
+### Component Diagram
+
+
+### Deployment Model
+
+
+### Acceptance Plan
+
+Our goals for the conclusion of Sprint 1 primarily revolved around accomplishing a minimally interactive interface that would allow a user to select different pages with a tab system. This meant the user must be able to switch between different pages freely and without error.
+
+
+### Construction Phase Plan
+
+Daiv: Use Case and Class Diagrams
+Daniel: Sequence Diagram, Component Model, ERD, and finished design template
+Josef: Deployment Model and ERD
+
+
+
+
