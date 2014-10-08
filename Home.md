@@ -117,6 +117,11 @@ Josef: Deployment Model and ERD
 ### Use Case
 ![Use Case ](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/UseCase.png)
 
+### Class Diagram
+![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/ClassDiagram.jpg)
+
+
+
 ## Sprint 1 Transition Phase
 
 
