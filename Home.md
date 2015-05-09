@@ -46,6 +46,8 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 ![Deployment Diagram: High level Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/DeploymentDiagram1.jpg)
 
+# Sprint 1
+
 ## Sprint 1 - Inception Phase
 
 ### Use Case:
@@ -205,3 +207,7 @@ The DU Explorer App is now capable of everything we established we were desired 
 ### Client Meeting
 
 Our meeting with the client was a great success as we demoed to her our app at its current stated and explained the future direction for development. Everything was received with approval and no alterations were required to our development path.
+
+# Sprint 2
+
+# Sprint 3
