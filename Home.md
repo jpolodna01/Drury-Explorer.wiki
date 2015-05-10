@@ -52,7 +52,7 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 ### Use Case:
 
-![Use Case-Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint%201.jpg)
+![Use Case-Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/UseCaseDiagram1.jpg)
 
 ### Risk Analysis:
 
