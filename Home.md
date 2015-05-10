@@ -64,7 +64,7 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 ### Cost Analysis:
 
-![Cost Estimate Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint%201%20Inception%20-%20Cost%20Analysis.jpg)
+![Cost Estimate Sprint 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint%201%20Inception%20-%20Cost%20Analysis.jpg)
 
 ### Tech Plan:
 
@@ -75,7 +75,7 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 ### Deployment Diagram:
 
-![Deployment Diagram Sprint 1 Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1InceptionDeployment.jpg)
+![Deployment Diagram Sprint 1 Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/DeploymentDiagram1.jpg)
 
 ## Sprint 1 Elaboration Phase
 
@@ -83,25 +83,25 @@ Our goal with this phase was to take everything established in inception and dev
 
 ### Use Case
 
-![Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/UseCase.jpg)
+![Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Elaboration/UseCase.jpg)
 
 ### Class Diagram
 
-![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/ClassDiagram.jpg)
+![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Elaboration/ClassDiagram.jpg)
 
 ### Sequence Diagrams
 
-![Sequence Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/Sequence1.png)
+![Sequence Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Elaboration/Sequence1.png)
 
 This sequence diagram is one of three that displays how the system operates through a single request being processed. The process for doing so is identical across the other two for map and halls.
 
 ### Component Diagram
 
-![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/Component.jpg)
+![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Elaboration/Component.jpg)
 
 ### Deployment Model
 
-![Deployment Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Elaboration/DeploymentModel.jpg)
+![Deployment Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Elaboration/DeploymentModel.jpg)
 
 ### Acceptance Plan
 
@@ -117,22 +117,22 @@ Josef: Deployment Model and ERD
 ## Sprint 1 Construction Phase
 
 ### Use Case
-![Use Case ](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/UseCase.png)
+![Use Case ](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/UseCase.png)
 
 ### Class Diagram
-![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/ClassDiagram.jpg)
+![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/ClassDiagram.jpg)
 
 ### Component Diagram
-![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Component.png)
+![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/Component.png)
 
 ### Deployment Model
-![Deployment Model](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/DeploymentModel.jpg)
+![Deployment Model](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/DeploymentModel.jpg)
 
 ### ERD
-![ERD](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/ERD.jpg)
+![ERD](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/ERD.jpg)
 
 ### Screen Template
-![Screen Template Mock](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Mock.png)
+![Screen Template Mock](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/Mock.png)
 
 ### Acceptance Procedures
 
@@ -141,10 +141,10 @@ For acceptance we were primarily interested in the app being capable of pulling 
 ### Unit and Integration Testing
 
 **Unit testing**
-![Testing 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Test1.png)
+![Testing 1](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/Test1.png)
 
 **Integration Testing**
-![Testing 2](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Test2.png)
+![Testing 2](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/Test2.png)
 
 ### Current Issues
 
@@ -159,10 +159,10 @@ Josef: Tech Plan, Deployment Diagram, and Risk Analysis
 ## Sprint 1 Transition Phase
 
 ###  Use Case
-![Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/UseCase.png)
+![Use Case](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Transition/UseCase.png)
 
 ###  Class Diagram
-![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/ClassDiagram.jpg)
+![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Transition/UseCase.png)
 
 ###  Risk Analysis
 
@@ -184,20 +184,20 @@ Both Android Studio and Google maps were sufficient in establishing a skeletal f
 
 ### Component Diagram
 
-![Component Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Construction/Component.png)
+![Component Diagram]https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Construction/Component.png)
 
 ### Deployment Diagram
-![Deployment Model](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/DeploymentModel.jpg)
+![Deployment Model](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Transition/DeploymentModel.jpg)
 
 ### Sequence Diagram
 **Hall Sequence**
-![Hall Sequence Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/SequenceHall.png)
+![Hall Sequence Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Transition/SequenceHall.png)
 
-**Department Sequence **
-![Department Sequence](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/SequenceBoundary.png)
+**Department Sequence**
+This was interchangeable with the hall sequence diagram, so not included.
 
 **Map Sequence**
-![Map Sequence](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1Transition/SequenceMap.png)
+![Map Sequence](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/Sprint1Transition/SequenceMap.png)
 
 
 ### Acceptance Test Report
