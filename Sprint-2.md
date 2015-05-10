@@ -5,10 +5,15 @@ The main goal of this sprint was to increase the functionality of the existing c
 ![Use Case Diagram for Sprint 2](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint2/UseCaseSprint2.jpg)
 
 ## Class Diagram
+![Class Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint2/ClassDiagram2.jpg)
 
 ## Sequence Diagrams
+![Sequence Department](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint2/Sequence%20Department.png)
+![Sequence Halls](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint2/Sequence%20Halls.png)
+![Sequence Maps](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint2/Sequence%20Map.png)
 
 ## Component Diagram
 ![Component Diagram for Sprint 2](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint2/ComponentDiagram2.png)
 
 ## Deployment Diagram
+![Deployment Diagram](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint2/Deployment.jpg)
