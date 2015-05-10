@@ -44,7 +44,7 @@ The **Secondary and Undecided Technologies** were technologies that we were deci
 
 ### Deployment Diagram:
 
-![Deployment Diagram: High level Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/DeploymentDiagram1.jpg)
+![Deployment Diagram: High level Inception](https://github.com/jpolodna01/Drury-Explorer/blob/master/Sprint1/DeploymentDiagramSprint1.jpg)
 
 # Sprint 1
 
